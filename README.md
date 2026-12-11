@@ -41,6 +41,14 @@
 Análise de dados temporais de arboviroses com SARIMAX para prever a demanda hospitalar. Projeto em grupo do curso de Ciência de Dados — Mackenzie.
 → [lucasJdeC/Projeto-Aplicado-4](https://github.com/lucasJdeC/Projeto-Aplicado-4)
 
+### 🤖 OCRWord — Conversor local de fotos e PDF para Word
+Conversor local e offline de imagens e PDF para Word, com OCR (RapidOCR), revisão guiada e interface gráfica (PySide6) e CLI. Python.
+→ [lucasJdeC/ocrword](https://github.com/lucasJdeC/ocrword)
+
+### 📱 EntreTelas — App de prática de inglês
+App Android de prática de inglês com desafios ao desbloquear o celular, revisão espaçada e biblioteca offline. Java + HTML/CSS/JavaScript.
+→ [lucasJdeC/entretelas](https://github.com/lucasJdeC/entretelas)
+
 ## 🤝 Vamos nos conectar?
 
 <p align="center">
