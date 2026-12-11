@@ -41,9 +41,6 @@
 Análise de dados temporais de arboviroses com SARIMAX para prever a demanda hospitalar. Projeto em grupo do curso de Ciência de Dados — Mackenzie.
 → [lucasJdeC/Projeto-Aplicado-4](https://github.com/lucasJdeC/Projeto-Aplicado-4)
 
-### 📊 Projeto de dados (em construção)
-Análise em SQL / dashboard em Power BI — próximo passo, depois do treino de SQL.
-
 ## 🤝 Vamos nos conectar?
 
 <p align="center">
