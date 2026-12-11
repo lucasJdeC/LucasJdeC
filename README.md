@@ -8,20 +8,21 @@
 
 ## 👨‍💻 Sobre mim
 
-- 🎓 Estudante de Ciência de Dados na Universidade Presbiteriana Mackenzie — último semestre, conclusão em dez/2026
-- 📊 Ex-Assistente de Logística na Tirolez (mar/2024 – abr/2026): monitoramento de entregas, indicadores e SLAs, auditoria de fretes, suporte a transportadoras e à área comercial no TOTVS
-- 🔄 Em transição de Logística para Dados
-- 🌱 Aprendendo agora: SQL, Power BI e Git/GitHub
+- 🎓 Estudante de Ciência de Dados na Universidade Presbiteriana Mackenzie — último semestre, conclusão prevista para dez/2026
+- 📊 Ex-Assistente de Logística na Tirolez (mar/2024 – abr/2026): experiência com extração e tratamento de dados, criação e acompanhamento de indicadores, monitoramento de SLAs, auditoria de fretes e suporte às áreas comercial e de transportes
+- ⚙️ Experiência prática com Excel avançado, Power Query e VBA, desenvolvendo automações, dashboards e soluções para otimização de processos
+- 🔄 Em transição de Logística para Dados, buscando aplicar minha experiência operacional e analítica na resolução de problemas através de dados
+- 🌱 Em desenvolvimento: SQL, Power BI, Python e Git/GitHub
 
 ## 🛠️ Tech Stack
 
 <p align="center">
-  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=python,sqlite,cs,git,github,vscode&theme=dark" /></a>
+  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=python,sqlite,git,github,vscode&theme=dark" /></a>
 </p>
 
 - **Dados:** Excel avançado, Power Query, SQL (em consolidação), Power BI (em consolidação)
 - **Automação:** VBA, Python, ETL operacional, KPIs e dashboards
-- **Outros:** C#, TOTVS
+- **Outros:** TOTVS
 
 ## 📊 GitHub Analytics
 
