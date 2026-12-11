@@ -3,7 +3,7 @@
 <h1 align="center">Olá, eu sou o Lucas Carvalho 👋</h1>
 
 <p align="center">
-  <a href="https://github.com/lucasJdeC"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=FF6B9D&center=true&vCenter=true&width=435&lines=Ciência+de+Dados;Analista+de+Dados+e+BI+Júnior;Excel+%7C+SQL+%7C+Power+BI;Automa%C3%A7%C3%A3o+e+Indicadores" alt="Typing SVG" /></a>
+  <a href="https://github.com/lucasJdeC"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=FF6B9D&center=true&vCenter=true&width=435&lines=Ci%C3%AAncia+de+Dados;Analista+de+Dados+e+BI+J%C3%BAnior;Excel+%7C+SQL+%7C+Power+BI;Automa%C3%A7%C3%A3o+e+Indicadores" alt="Typing SVG" /></a>
 </p>
 
 ## 👨‍💻 Sobre mim
