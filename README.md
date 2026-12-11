@@ -16,7 +16,7 @@
 ## 🛠️ Tech Stack
 
 <p align="center">
-  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=python,postgres,mysql,sqlite,cs,git,github,vscode&theme=dark" /></a>
+  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=python,sqlite,cs,git,github,vscode&theme=dark" /></a>
 </p>
 
 - **Dados:** Excel avançado, Power Query, SQL (em consolidação), Power BI (em consolidação)
