@@ -1,0 +1,50 @@
+![Banner](banner.png)
+
+<h1 align="center">Olá, eu sou o Lucas Carvalho 👋</h1>
+
+<p align="center">
+  <a href="https://github.com/lucasJdeC"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=FF6B9D&center=true&vCenter=true&width=435&lines=Ciência+de+Dados;Analista+de+Dados+e+BI+Júnior;Excel+%7C+SQL+%7C+Power+BI;Automa%C3%A7%C3%A3o+e+Indicadores" alt="Typing SVG" /></a>
+</p>
+
+## 👨‍💻 Sobre mim
+
+- 🎓 Estudante de Ciência de Dados na Universidade Presbiteriana Mackenzie — último semestre, conclusão em dez/2026
+- 📊 Ex-Assistente de Logística na Tirolez (mar/2024 – abr/2026): monitoramento de entregas, indicadores e SLAs, auditoria de fretes, suporte a transportadoras e à área comercial no TOTVS
+- 🔄 Em transição de Logística para Dados
+- 🌱 Aprendendo agora: SQL, Power BI e Git/GitHub
+
+## 🛠️ Tech Stack
+
+<p align="center">
+  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=python,postgres,mysql,sqlite,cs,git,github,vscode&theme=dark" /></a>
+</p>
+
+- **Dados:** Excel avançado, Power Query, SQL (em consolidação), Power BI (em consolidação)
+- **Automação:** VBA, Python, ETL operacional, KPIs e dashboards
+- **Outros:** C#, TOTVS
+
+## 📊 GitHub Analytics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=lucasJdeC&show_icons=true&theme=radical&hide_border=true" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=lucasJdeC&layout=compact&theme=radical&hide_border=true" />
+</p>
+
+## 🐍 Contribution Graph
+
+![Snake animation](https://raw.githubusercontent.com/lucasJdeC/lucasJdeC/output/github-contribution-grid-snake.svg)
+
+## 📁 Projetos
+
+### 📊 Projeto Aplicado IV — Previsão de demanda hospitalar (SARIMAX)
+Análise de dados temporais de arboviroses com SARIMAX para prever a demanda hospitalar. Projeto em grupo do curso de Ciência de Dados — Mackenzie.
+→ [lucasJdeC/Projeto-Aplicado-4](https://github.com/lucasJdeC/Projeto-Aplicado-4)
+
+### 📊 Projeto de dados (em construção)
+Análise em SQL / dashboard em Power BI — próximo passo, depois do treino de SQL.
+
+## 🤝 Vamos nos conectar?
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/lucas-carvalho-la"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+</p>
